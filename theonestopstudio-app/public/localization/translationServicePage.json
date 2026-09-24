@@ -5,8 +5,6 @@
     "filterBarber": "Barber",
     "filterBeauty": "Beauty",
     "filterOther": "Other",
-    "filterPermanent": "Permanent Cosmetics",
-    "filterPiercing": "Piercings",
     "servicesData": [
       {
         "category": "Barber Services",
@@ -75,21 +73,6 @@
           { "name": "Eyebrow Lamination", "price": "$65" },
           { "name": "Eyebrow Lamination & Tint", "price": "$75" }
         ]
-      },
-      {
-        "category": "Permanent Cosmetic Services",
-        "services": [
-          { "name": "Microblading", "price": "$400" },
-          { "name": "Tattoo Shading", "price": "$350" },
-          { "name": "2-4 Week Touch Up", "price": "$200" }
-        ]
-      },
-      {
-        "category": "Piercing Services",
-        "services": [
-          { "name": "Nose Piercing", "price": "$25" },
-          { "name": "Ear Lobe Piercing", "price": "$55" }
-        ]
       }
     ]
   },
@@ -99,8 +82,6 @@
     "filterBarber": "Barbería",
     "filterBeauty": "Belleza",
     "filterOther": "Otros",
-    "filterPermanent": "Cosméticos Permanentes",
-    "filterPiercing": "Perforaciones",
     "servicesData": [
       {
         "category": "Servicios de Barbería",
@@ -166,21 +147,6 @@
           { "name": "Retoque de Lifting de Pestañas", "price": "$35" },
           { "name": "Laminación de Cejas", "price": "$65" },
           { "name": "Laminación de Cejas y Tinte", "price": "$75" }
-        ]
-      },
-      {
-        "category": "Servicios de Cosméticos Permanentes",
-        "services": [
-          { "name": "Microblading", "price": "$400" },
-          { "name": "Sombreado de Tatuaje", "price": "$350" },
-          { "name": "Retoque de 2-4 Semanas", "price": "$200" }
-        ]
-      },
-      {
-        "category": "Servicios de Perforación",
-        "services": [
-          { "name": "Perforación de Nariz", "price": "$25" },
-          { "name": "Perforación de Lóbulo de Oreja", "price": "$55" }
         ]
       }
     ]

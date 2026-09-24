@@ -23,8 +23,8 @@ type Translations = {
   filterBarber: string;
   filterBeauty: string;
   filterOther: string;
-  filterPermanent: string;
-  filterPiercing: string;
+  // filterPermanent: string;
+  // filterPiercing: string;
   servicesData: ServiceCategory[];
 };
 
@@ -96,7 +96,7 @@ export default function ServicesPage() {
             >
               {t.filterOther}
             </button>
-            <button 
+            {/* <button 
               className={activeFilter === (lang === "en" ? "Permanent Cosmetic Services" : lang === "es" ? "Servicios de Cosméticos Permanentes" : "영구 화장 서비스") ? "active" : ""}
               onClick={() => handleFilterChange(lang === "en" ? "Permanent Cosmetic Services" : lang === "es" ? "Servicios de Cosméticos Permanentes" : "영구 화장 서비스")}
             >
@@ -107,7 +107,7 @@ export default function ServicesPage() {
               onClick={() => handleFilterChange(lang === "en" ? "Piercing Services" : lang === "es" ? "Servicios de Perforación" : "피어싱 서비스")}
             >
               {t.filterPiercing}
-            </button>
+            </button> */}
           </div>
 
           <div className="services-container" id="servicesContainer">
