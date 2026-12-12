@@ -11,22 +11,22 @@
         "services": [
           { "name": "Haircut (Fades/Tapers)", "price": "$50" },
           { "name": "Haircut & Eyebrows", "price": "$70" },
-          { "name": "Haircut with Hot towel massage", "price": "$65" },
-          { "name": "Haircut with facial", "price": "$70" },
-          { "name": "Haircut with facial & hot towel massage", "price": "$80" },
+          { "name": "Haircut with Hot towel massage", "price": "$70" },
+          { "name": "Haircut with facial", "price": "$75" },
+          { "name": "Haircut with facial & hot towel massage", "price": "$85" },
           { "name": "Combo A (Haircut & Hot towel Massage & Facial & Eyebrows) — NO BEARD INCLUDED", "price": "$90" },
           { "name": "Haircut & Beard", "price": "$75" },
-          { "name": "Haircut & Beard & Hot Towel Massage", "price": "$85" },
+          { "name": "Haircut & Beard & Hot Towel Massage", "price": "$90" },
           { "name": "Haircut & Beard & Eyebrows", "price": "$90" },
-          { "name": "Haircut & Beard & Facial", "price": "$90" },
+          { "name": "Haircut & Beard & Facial", "price": "$95" },
           { "name": "Combo B (Haircut & Beard & Hot towel Massage & Facial & Eyebrows)", "price": "$110" },
-          { "name": "Haircut & Braids (prices vary on braid style)", "price": "$90+" },
+          { "name": "Haircut & Braids (prices vary on braid style)", "price": "$95" },
           { "name": "Beard Only", "price": "$30" },
           { "name": "Mustache", "price": "$20" },
           { "name": "Line Up (Razor around the perimeter of Hair)", "price": "$35" },
           { "name": "Shape Up (Razor around the perimeter of Hair and Beard)", "price": "$40" },
           { "name": "Haircut Design (may vary on design)", "price": "$10+" },
-          { "name": "Kids Haircut", "price": "$35" }
+          { "name": "Kids Haircut", "price": "$40" }
 
         ]
       },
@@ -88,22 +88,22 @@
         "services": [
           { "name": "Corte de Cabello (Fades/Tapers)", "price": "$50" },
           { "name": "Corte de Cabello y Cejas", "price": "$70" },
-          { "name": "Corte de Cabello con Masaje de Toalla Caliente", "price": "$65" },
+          { "name": "Corte de Cabello con Masaje de Toalla Caliente", "price": "$70" },
           { "name": "Corte de Cabello con Facial", "price": "$70" },
-          { "name": "Corte de Cabello con Facial y Masaje de Toalla Caliente", "price": "$80" },
+          { "name": "Corte de Cabello con Facial y Masaje de Toalla Caliente", "price": "$85" },
           { "name": "Combo A (Corte de Cabello & Masaje de Toalla Caliente & Facial & Cejas) — SIN BARBA", "price": "$90" },
           { "name": "Corte de Cabello y Barba", "price": "$75" },
-          { "name": "Corte de Cabello y Barba & Masaje de Toalla Caliente", "price": "$85" },
+          { "name": "Corte de Cabello y Barba & Masaje de Toalla Caliente", "price": "$90" },
           { "name": "Corte de Cabello y Barba y Cejas", "price": "$90" },
-          { "name": "Corte de Cabello y Barba y Facial", "price": "$90" },
+          { "name": "Corte de Cabello y Barba y Facial", "price": "$95" },
           { "name": "Combo B (Corte de Cabello & Barba & Masaje de Toalla Caliente & Facial & Cejas)", "price": "$110" },
-          { "name": "Corte de Cabello y Trenzas (los precios varían según el estilo de trenza)", "price": "$90+" },
+          { "name": "Corte de Cabello y Trenzas (los precios varían según el estilo de trenza)", "price": "$95" },
           { "name": "Solo Barba", "price": "$30" },
           { "name": "Bigote", "price": "$20" },
           { "name": "Line Up (Navaja alrededor del perímetro del cabello)", "price": "$35" },
           { "name": "Shape Up (Navaja alrededor del perímetro del cabello y barba)", "price": "$40" },
           { "name": "Diseño de Corte de Cabello (puede variar según el diseño)", "price": "$10+" },
-          { "name": "Corte de Cabello para Ninos", "price": "$35" }        ]
+          { "name": "Corte de Cabello para Ninos", "price": "$40" }        ]
       },
       {
         "category": "Servicios de Belleza",
@@ -165,22 +165,22 @@
         "services": [
           { "name": "헤어컷 (페이드/테이퍼)", "price": "$50" },
           { "name": "헤어컷 & 눈썹", "price": "$70" },
-          { "name": "뜨거운 타월 마사지가 포함된 헤어컷", "price": "$65" },
+          { "name": "뜨거운 타월 마사지가 포함된 헤어컷", "price": "$70" },
           { "name": "페이셜이 포함된 헤어컷", "price": "$70" },
-          { "name": "페이셜 & 뜨거운 타월 마사지가 포함된 헤어컷", "price": "$80" },
+          { "name": "페이셜 & 뜨거운 타월 마사지가 포함된 헤어컷", "price": "$85" },
           { "name": "콤보 A (헤어컷 & 뜨거운 타월 마사지 & 페이셜 & 눈썹) — 수염 불포함", "price": "$90" },
           { "name": "헤어컷 & 수염", "price": "$75" },
-          { "name": "헤어컷 & 수염 & 뜨거운 타월 마사지", "price": "$85" },
+          { "name": "헤어컷 & 수염 & 뜨거운 타월 마사지", "price": "$90" },
           { "name": "헤어컷 & 수염 & 눈썹", "price": "$90" },
-          { "name": "헤어컷 & 수염 & 페이셜", "price": "$90" },
+          { "name": "헤어컷 & 수염 & 페이셜", "price": "$95" },
           { "name": "콤보 B (헤어컷 & 수염 & 뜨거운 타월 마사지 & 페이셜 & 눈썹)", "price": "$110" },
-          { "name": "헤어컷 & 땋기 (땋기 스타일에 따라 가격이 다름)", "price": "$90+" },
+          { "name": "헤어컷 & 땋기 (땋기 스타일에 따라 가격이 다름)", "price": "$95" },
           { "name": "수염만", "price": "$30" },
           { "name": "콧수염", "price": "$20" },
           { "name": "라인업 (머리 둘레에 면도기)", "price": "$35" },
           { "name": "쉐이프업 (머리와 수염 둘레에 면도기)", "price": "$40" },
           { "name": "헤어컷 디자인 (디자인에 따라 다를 수 있음)", "price": "$10+" },
-          { "name": "어린이 이발", "price": "$35" }
+          { "name": "어린이 이발", "price": "$40" }
         ]
       },
       {
